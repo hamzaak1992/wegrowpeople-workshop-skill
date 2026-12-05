@@ -16,10 +16,10 @@ This file is locked for the day — it's the official run-of-show, not something
 
 ### Everyday AI workshop
 
-For the Everyday AI workshop (AI Brain → connect tools → add your data → dashboard → scheduler), load `workshop-runner-everyday-ai.md` instead:
+For the Everyday AI workshop (AI Brain → connect tools → add your data → dashboard → scheduler), load `workshop-runner-halfday.md` instead:
 
 ```
-Please read and follow the instructions in this file to run today's workshop with me: https://raw.githubusercontent.com/hamzaak1992/wegrowpeople-workshop-skill/main/workshop-runner-everyday-ai.md
+Please read and follow the instructions in this file to run today's workshop with me: https://raw.githubusercontent.com/hamzaak1992/wegrowpeople-workshop-skill/main/workshop-runner-halfday.md
 ```
 
 ## Attendee/trainer pages
